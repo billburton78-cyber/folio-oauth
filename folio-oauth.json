@@ -1,0 +1,16 @@
+{
+  "client_name": "Folio Audiobook Studio",
+  "redirect_uris": [
+    "http://127.0.0.1:49738/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "text_to_speech flows speech_history_read",
+  "client_id": "https://billburton78-cyber.github.io/folio-oauth/folio-oauth.json"
+}
